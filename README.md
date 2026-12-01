@@ -1,6 +1,6 @@
 # TP noté Web Temps Réel 1 — Suivi de commandes en direct (SSE)
 
-**Dépôt Git :** <https://github.com/VOTRE-COMPTE/VOTRE-DEPOT>
+**Dépôt Git :** <https://github.com/sylvainatn/TP-web-temps-reel>
 
 ## Lancement
 
