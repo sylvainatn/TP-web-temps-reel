@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boutique — commandes en direct</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Boutique — tableau de bord</h1>
+      <span id="conn" class="pill off">flux : connexion…</span>
+    </header>
+    <main>
+      <section>
+        <h2>Produits (stock en direct)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Produit</th>
+              <th>Stock</th>
+            </tr>
+          </thead>
+          <tbody id="products"></tbody>
+        </table>
+      </section>
+      <section>
+        <h2>Nouvelle commande</h2>
+        <form id="order-form">
+          <label
+            >Client
+            <select id="user" required></select
+          ></label>
+          <label
+            >Produit
+            <select id="product" required></select
+          ></label>
+          <label
+            >Quantité <input id="qty" type="number" min="1" value="1" required
+          /></label>
+          <button type="submit">Commander</button>
+        </form>
+        <p id="form-msg" class="msg" role="alert"></p>
+      </section>
+      <section>
+        <h2>Commandes</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Client</th>
+              <th>Produit</th>
+              <th>Qté</th>
+              <th>Statut</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="orders"></tbody>
+        </table>
+        <p id="action-msg" class="msg" role="alert"></p>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

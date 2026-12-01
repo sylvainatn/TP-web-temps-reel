@@ -1,0 +1,27 @@
+body {
+  font-family: sans-serif;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 10px;
+}
+table {
+  border-collapse: collapse;
+}
+th,
+td {
+  border: 1px solid #999;
+  padding: 4px 8px;
+  text-align: left;
+}
+[hidden] {
+  display: none;
+}
+.step.current {
+  font-weight: bold;
+}
+.step.done {
+  text-decoration: line-through;
+}
+.msg {
+  color: red;
+}
